@@ -173,7 +173,7 @@
       "name": "Cue",
       "date": "2026-10",
       "objective": "Improvising accompaniment for contemporary dance rehearsals means responding to fast, specific instructions — tempo, meter, phrasing, texture — and I wanted a practice tool that mimics that call-and-response without an instructor in the room.",
-      "impact": "I built an offline prompt generator that randomizes musical parameters and weaves them into spoken-style cues via client-side template grammar (no API). Users can lock or reroll individual fields, toggle a UI tempo light pulse, and randomize a new generated new prompts from the keyboard.",
+      "impact": "I built an in-browser prompt generator that randomizes musical parameters and weaves them into spoken-style cues via client-side template grammar (no API). Calendar-based seasonal vocabulary refreshes style and texture pools by month; users can lock or randomize individual fields, with meter randomization cascading phrasing when it is unlocked so cues stay musically coherent. Spacebar gives a new prompt; users can toggle a tempo- and energy-synced visual pulse; aria-live callouts and reduced-motion adherance keep it accessible.",
       "stack": ["JavaScript", "HTML", "CSS"],
       "projectCategories": ["vibe-code"],
       "layout": "media-right",
