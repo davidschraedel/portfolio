@@ -1,4 +1,5 @@
 import profile from "./profile.json";
+import resumeUrl from "../assets/resume.pdf";
 
 export interface SiteConfig {
   name: string;
@@ -40,7 +41,7 @@ export const site: SiteConfig = {
   linkedInUrl: profile.presence.linkedin,
   githubUrl: profile.presence.github,
   substackUrl: profile.presence.substack,
-  resumePath: `${import.meta.env.BASE_URL}${profile.person.resume}`,
+  resumePath: resumeUrl,
   hero: {
     contrastLead: profile.hero.contrastLead,
   },
