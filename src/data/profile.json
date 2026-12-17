@@ -4,8 +4,7 @@
     "email": "davidschraedel@gmail.com",
     "location": "Salt Lake City, UT",
     "timezone": "America/Denver",
-    "openToWork": true,
-    "resume": "resume.pdf"
+    "openToWork": true
   },
   "about": {
     "heading": "About Me",
